@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://azraz6.github.io/routinevault-legal/sitemap.xml
