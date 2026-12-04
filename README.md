@@ -9,9 +9,9 @@ Hosted with GitHub Pages at:
 
 These are the URLs used in App Store Connect and in the app's review notes.
 
-The previous `asarudeenVT/routinevault-legal` site remains online as a fallback until
-RoutineVault 1.0.1 (which carries the new URLs) is released. Do not delete or archive it
-before then.
+The previous GitHub Pages host now redirects to this site so the URLs currently printed on the
+live 1.0 App Store listing still resolve. Do not delete or archive that redirect until RoutineVault
+1.0.1 is released.
 
 ## Update the site
 
