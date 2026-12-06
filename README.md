@@ -16,6 +16,9 @@ Hosted with GitHub Pages at:
 
 These are the URLs used in App Store Connect and in the app's review notes.
 
+**Deployed:** December 6, 2026 — `azraz6/routinevault-legal` commit `93e21da`. The expanded site,
+seven articles, printable journal PDF and the December 6 privacy policy are live.
+
 The previous GitHub Pages host now redirects to this site so the URLs currently printed on the
 live 1.0 App Store listing still resolve. Do not delete or archive that redirect until RoutineVault
 1.0.1 is released.
