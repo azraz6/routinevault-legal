@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ — RoutineVault Private Medication Tracker</title>
+  <meta name="description" content="Answers about RoutineVault privacy, app lock, backups, reminders, free and Pro features, exports, medical boundaries and data deletion.">
+  <link rel="canonical" href="https://azraz6.github.io/routinevault-legal/faq.html">
+  <meta property="og:title" content="RoutineVault FAQ">
+  <meta property="og:description" content="Privacy, backups, reminders, pricing and the medical boundary — answered plainly.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://azraz6.github.io/routinevault-legal/faq.html">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "mainEntity":[
+      {"@type":"Question","name":"Is RoutineVault free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Unlimited logging, editing and history, up to three compounds, calendar, basic reminders, inventory, progress, workouts, personal fields, symptoms, timeline and a basic PDF report are free. Pro adds unlimited compounds, CSV and full-history reports, advanced inventory reports and widgets."}},
+      {"@type":"Question","name":"Does RoutineVault require an account?","acceptedAnswer":{"@type":"Answer","text":"No. There is no sign-in. Core tracking works without an account, and records are stored locally on the device."}},
+      {"@type":"Question","name":"Does RoutineVault provide dosing advice?","acceptedAnswer":{"@type":"Answer","text":"No. RoutineVault is personal record-keeping software, not a medical device. It does not calculate doses, recommend titration, provide injection instructions, diagnose or treat. All amounts and schedules must come from you and your clinician."}},
+      {"@type":"Question","name":"Can I lock the app?","acceptedAnswer":{"@type":"Answer","text":"Yes. App lock is optional and uses Face ID, Touch ID or your device passcode. Enable it in Data & Privacy. RoutineVault never sees biometric data."}},
+      {"@type":"Question","name":"How do backups work?","acceptedAnswer":{"@type":"Answer","text":"Create a complete local JSON archive from Data & Privacy. RoutineVault verifies it before reporting success. You can share or save it, then restore later with Merge or Replace. Replace creates a safety copy first. The archive is not encrypted and is never uploaded by the app."}}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header"><div class="wrap nav"><a class="brand" href="index.html"><img src="assets/icon.png" alt="">ROUTINEVAULT</a><nav class="nav-links"><a href="features.html">Features</a><a href="glp-1-tracker.html">GLP-1 tracker</a><a href="blog.html">Articles</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a></nav></div></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="breadcrumb"><a href="index.html">Home</a> / FAQ</div>
+        <h1>Straight answers.</h1>
+        <p>What RoutineVault does, what it does not do and how your records are handled.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap prose">
+        <h2>Privacy &amp; data</h2>
+        <details class="faq" open><summary>Does RoutineVault require an account?</summary><p>No. There is no sign-in, email or password. Core tracking works immediately. Records are stored in the app's local storage on your device.</p></details>
+        <details class="faq"><summary>Does RoutineVault upload my records?</summary><p>No. This version does not enable cloud sync and does not send records to the developer. Reports and backups are created on your device and leave only when you choose to share or save them.</p></details>
+        <details class="faq"><summary>Does RoutineVault use advertising or analytics SDKs?</summary><p>No. There are no ads, third-party analytics SDKs or advertising trackers. RoutineVault records a small set of activation events locally so you can see a usage summary; those events contain no medication names, doses, notes, weights or photos and are never uploaded.</p></details>
+        <details class="faq"><summary>Can I lock the app?</summary><p>Yes. App lock is optional and uses Face ID, Touch ID or your device passcode. Enable it in Data &amp; Privacy. RoutineVault never sees biometric data.</p></details>
+        <details class="faq"><summary>What happens if I lose my phone?</summary><p>The records are stored on the device. Create a verified local backup and save it somewhere you control, such as a secure folder or your own storage. RoutineVault cannot recover a backup that was never created or saved.</p></details>
+        <details class="faq"><summary>How do I delete everything?</summary><p>Profile → Data &amp; Privacy → Delete everything permanently. This removes local records, photos and audit history. It cannot be undone.</p></details>
+
+        <h2>Records &amp; editing</h2>
+        <details class="faq"><summary>Can I edit a past entry?</summary><p>Yes. Open History or the personal timeline, choose the entry, then Edit. The correction is recorded in the audit trail. If a supply was linked, the inventory change is reversed and reapplied in the same save.</p></details>
+        <details class="faq"><summary>Can I restore something I deleted?</summary><p>Yes. Deleted items move to Data &amp; Privacy → Recently deleted. Dose restores also reapply their inventory effect.</p></details>
+        <details class="faq"><summary>Can I record a skipped or missed dose?</summary><p>Yes. Mark the entry as taken, skipped, delayed or missed. RoutineVault records what happened and does not judge or change your schedule automatically.</p></details>
+        <details class="faq"><summary>Can I add my own fields?</summary><p>Yes. Personal fields support number, text, date, yes/no and single-choice values. You can decide which fields appear in quick logging.</p></details>
+
+        <h2>Reminders</h2>
+        <details class="faq"><summary>Are reminders push notifications?</summary><p>No. They are local notifications scheduled on your device. This version does not require a server or account for reminders.</p></details>
+        <details class="faq"><summary>Why did a reminder not appear?</summary><p>Check iOS notification permission, whether the schedule is paused, the reminder lead time and quiet hours. RoutineVault rebuilds reminders when the app opens or the time zone changes.</p></details>
+        <details class="faq"><summary>Can I hide compound names on the lock screen?</summary><p>Yes. Privacy-safe previews are the default. Notifications say “RoutineVault reminder” without the compound name unless you enable details.</p></details>
+
+        <h2>Reports &amp; backups</h2>
+        <details class="faq"><summary>Can I export my records?</summary><p>Yes. Generate a healthcare-visit PDF, dose history, progress report, workout history or inventory report. Basic PDF reports are free. CSV and full-history reports are part of Pro. Files are created on your device.</p></details>
+        <details class="faq"><summary>How do backups work?</summary><p>Create a complete local JSON archive from Data &amp; Privacy. RoutineVault verifies it before reporting success. You can share or save it, then restore later with Merge or Replace. Replace creates a safety copy first. The archive is not encrypted and is never uploaded by the app.</p></details>
+        <details class="faq"><summary>Does RoutineVault sync between devices?</summary><p>This version keeps records local on one device. Cloud sync is not enabled. You can create a verified backup, save it and restore it on another device using the same app and your own file storage.</p></details>
+
+        <h2>Free, Pro &amp; medical boundary</h2>
+        <details class="faq"><summary>What is free?</summary><p>Unlimited logging, editing and history; up to three compounds; calendar; basic reminders; inventory; progress; workouts; personal fields; symptom journal; timeline and a basic PDF report. Essential tracking is free forever.</p></details>
+        <details class="faq"><summary>What does Pro add?</summary><p>Unlimited compounds, CSV export, full-history reports, advanced inventory reports and home-screen widgets. Pro is an optional monthly or annual subscription. There is no forced trial.</p></details>
+        <details class="faq"><summary>Does RoutineVault recommend doses or protocols?</summary><p>No. RoutineVault is a personal record-keeping application, not a medical device or treatment service. It does not provide dosing recommendations, titration, injection instructions, diagnosis or treatment advice. All amounts and schedules must come from you and your clinician.</p></details>
+        <details class="faq"><summary>Is RoutineVault for emergencies?</summary><p>No. It is not a monitoring or emergency service. If you are unwell or concerned about a product or dose, seek professional medical help.</p></details>
+
+        <div class="article-cta"><h2 style="color:white;margin-top:0">Still have a question?</h2><p>Email support and we will help with the app, your data or a subscription. We cannot answer medical questions.</p><a class="button" href="support.html">Contact support</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap footer-grid"><div><strong style="color:var(--ink)">ROUTINEVAULT</strong><br>Private GLP-1 &amp; medication record keeping.</div><div class="footer-links"><a href="index.html">Home</a><a href="features.html">Features</a><a href="glp-1-tracker.html">GLP-1 tracker</a><a href="medication-log.html">Medication log</a><a href="medication-reminders.html">Reminders</a><a href="blog.html">Articles</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></div></div><div class="wrap" style="margin-top:22px">© 2026 RoutineVault. Personal record-keeping, not medical advice.</div></footer>
+</body>
+</html>

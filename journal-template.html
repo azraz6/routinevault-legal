@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Printable Medication Journal — RoutineVault</title>
+  <meta name="description" content="A free one-week printable medication journal with entries, supplies, notes and questions for your next appointment.">
+  <link rel="canonical" href="https://azraz6.github.io/routinevault-legal/journal-template.html">
+  <meta property="og:title" content="Free Printable Medication Journal">
+  <meta property="og:description" content="A simple one-week template for a personal medication record.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://azraz6.github.io/routinevault-legal/journal-template.html">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .print-sheet { background: white; border: 1px solid var(--line); border-radius: 18px; padding: 30px; margin: 30px 0; overflow-x: auto; }
+    .print-sheet h2 { font-size: 24px; margin: 0 0 4px; }
+    .print-sheet .sub { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+    .week-grid { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 11px; }
+    .week-grid th { background: #eef8f4; text-align: left; padding: 7px; border: 1px solid #cfdde2; font-size: 10px; text-transform: uppercase; letter-spacing: .06em; }
+    .week-grid td { border: 1px solid #cfdde2; height: 46px; padding: 6px; vertical-align: top; color: #617183; }
+    .notes-box { border: 1px solid #cfdde2; border-radius: 10px; min-height: 80px; padding: 10px; margin-top: 14px; }
+    .notes-box strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: #617183; margin-bottom: 4px; }
+    .print-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+    @media print {
+      .site-header, .site-footer, .no-print, .cta-row, .article-cta { display: none !important; }
+      body { background: white; }
+      .legal { padding: 0; }
+      .wrap { width: 100%; }
+      .print-sheet { border: 0; padding: 0; margin: 0; page-break-inside: avoid; overflow: visible; }
+      .week-grid { min-width: 0; }
+      .week-grid td { height: 64px; }
+      @page { size: A4 portrait; margin: 16mm; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header"><div class="wrap nav"><a class="brand" href="index.html"><img src="assets/icon.png" alt="">ROUTINEVAULT</a><nav class="nav-links"><a href="features.html">Features</a><a href="glp-1-tracker.html">GLP-1 tracker</a><a href="blog.html">Articles</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a></nav></div></header>
+
+  <main class="legal wrap">
+    <div class="breadcrumb no-print"><a href="index.html">Home</a> / <a href="blog.html">Articles</a> / Journal template</div>
+    <p class="eyebrow no-print" style="margin-top:26px">Free resource</p>
+    <h1 class="no-print">Printable medication journal</h1>
+    <p class="no-print" style="color:var(--muted);max-width:720px">A one-week paper template for entries, supplies, notes and questions. Print it, fill it in, and use it alongside the app or on its own.</p>
+    <div class="print-actions no-print">
+      <a class="button" href="assets/routinevault-medication-journal.pdf" download>Download PDF</a>
+      <button class="button secondary" onclick="window.print()" style="font:inherit;cursor:pointer">Print this page</button>
+      <a class="button secondary" href="https://apps.apple.com/us/app/routinevault/id6841020772">Open the app instead</a>
+    </div>
+
+    <div class="print-sheet">
+      <h2>My medication journal</h2>
+      <div class="sub">One week per page. Record what actually happened; bring the questions to your next appointment. Not medical advice.<br><strong>Status key:</strong> T = Taken · S = Skipped · D = Delayed · M = Missed</div>
+
+      <table class="week-grid">
+        <thead>
+          <tr><th style="width:12%">Day</th><th style="width:14%">Time</th><th style="width:22%">Medication</th><th style="width:12%">Amount</th><th style="width:14%">Status</th><th>Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Mon</td><td></td><td></td><td></td><td>T&nbsp; S&nbsp; D&nbsp; M</td><td></td></tr>
+          <tr><td>Tue</td><td></td><td></td><td></td><td>T&nbsp; S&nbsp; D&nbsp; M</td><td></td></tr>
+          <tr><td>Wed</td><td></td><td></td><td></td><td>T&nbsp; S&nbsp; D&nbsp; M</td><td></td></tr>
+          <tr><td>Thu</td><td></td><td></td><td></td><td>T&nbsp; S&nbsp; D&nbsp; M</td><td></td></tr>
+          <tr><td>Fri</td><td></td><td></td><td></td><td>T&nbsp; S&nbsp; D&nbsp; M</td><td></td></tr>
+          <tr><td>Sat</td><td></td><td></td><td></td><td>T&nbsp; S&nbsp; D&nbsp; M</td><td></td></tr>
+          <tr><td>Sun</td><td></td><td></td><td></td><td>T&nbsp; S&nbsp; D&nbsp; M</td><td></td></tr>
+        </tbody>
+      </table>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px">
+        <div class="notes-box"><strong>Supply check</strong>What do I have left? What expires soon? What do I need to reorder?</div>
+        <div class="notes-box"><strong>How I felt</strong>Sleep, appetite, energy, symptoms — in my own words.</div>
+      </div>
+      <div class="notes-box" style="min-height:82px"><strong>Questions for my next appointment</strong>Write three questions. Ask your clinician; do not change a dose based on this sheet.</div>
+      <p class="fine" style="margin-top:10px;font-size:10px">RoutineVault is a personal record-keeping tool. It is not a medical device and does not provide dosing, titration, injection, diagnostic or treatment advice. Always follow the guidance of a qualified healthcare professional.</p>
+    </div>
+
+    <div class="article-cta no-print">
+      <h2 style="color:white;margin-top:0">Prefer a searchable record?</h2>
+      <p>RoutineVault keeps the same information editable, private and exportable on your iPhone.</p>
+      <a class="button" href="https://apps.apple.com/us/app/routinevault/id6841020772">Download RoutineVault</a>
+    </div>
+  </main>
+
+  <footer class="site-footer no-print"><div class="wrap footer-grid"><div><strong style="color:var(--ink)">ROUTINEVAULT</strong><br>Private GLP-1 &amp; medication record keeping.</div><div class="footer-links"><a href="index.html">Home</a><a href="features.html">Features</a><a href="blog.html">Articles</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></div></div><div class="wrap" style="margin-top:22px">© 2026 RoutineVault. Personal record-keeping, not medical advice.</div></footer>
+</body>
+</html>
